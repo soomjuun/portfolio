@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="전수민의 사업운영 포트폴리오. 직영점 손익 전망과 구독 수익성 관리, CRM 기반 고객 유지와 매출 성장, 운영 시스템 구축과 현장 표준화 경험을 소개합니다.">
+  <meta name="description" content="꾸욱꾸욱 스튜디오 전략기획 실장의 담당 분야인 전사 전략기획, 투자 및 IR, 부동산 개발과 전수민의 손익 전망, 영업 계획, 고객 유지 성과를 소개합니다.">
   <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="전수민 | 사업운영 리더">
-  <meta property="og:description" content="손익 관리와 고객 경험 개선을 이끄는 사업운영 리더. 주요 경력과 성과, 직접 구축한 운영 대시보드를 소개합니다.">
+  <meta property="og:title" content="전수민 | 전략기획 리더">
+  <meta property="og:description" content="프로젝트의 투자 가치와 팀의 실행 역량을 함께 봅니다. 꾸욱꾸욱 스튜디오의 전략기획 직무와 연간 손익 전망, 분기 영업 계획, 재계약 전략 사례를 소개합니다.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://soominj-portfolio.vercel.app/">
-  <title>전수민 | 사업운영 리더</title>
+  <title>전수민 | 전략기획 리더</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
   <style>
     :root { color-scheme: light; --ink: #11191d; --muted: #576570; --accent: #00785e; --line: #dce3e6; --soft: #f5f8f8; }
@@ -41,19 +41,22 @@
     .hero { padding-block: 48px 36px; }
     .eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; margin-bottom: 12px; }
     .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 42px; }
-    .hero h1 { font-size: 76px; font-weight: 800; line-height: 1.13; margin-bottom: 20px; }
+    .hero h1 { font-size: 76px; font-weight: 800; line-height: 1.13; margin-bottom: 8px; }
     .hero-title { font-size: 29px; font-weight: 750; line-height: 1.45; text-wrap: balance; }
     .hero-title span { display: inline-block; }
     .hero-title .hero-position { color: var(--accent); }
     .hero-description { font-size: 18px; color: var(--muted); line-height: 1.7; margin-top: 14px; }
-    .hero-description > span { display: block; }
-    .hero-description .intro-phrase { display: inline; }
-    .hero-role { margin-top: 24px; font-size: 15px; font-weight: 600; }
+    .hero-role { margin-bottom: 18px; font-size: 15px; font-weight: 650; }
+    .hero-role [data-studio-label] { color: var(--muted); font-weight: 500; }
     .hero-career { margin-top: 4px; font-size: 15px; color: var(--muted); }
     .hero-aside { border-left: 1px solid var(--line); padding: 30px 0 16px 30px; align-self: stretch; }
     .hero-aside::before { content: ""; display: block; width: 40px; height: 3px; background: var(--accent); margin-bottom: 22px; }
     .hero-aside p { color: var(--muted); font-size: 16px; line-height: 1.8; }
-    .hero-aside .aside-label { margin-top: 32px; color: #63747c; font-size: 11px; line-height: 1.9; }
+    .hero-aside .aside-label { margin-bottom: 8px; color: #63747c; font-size: 13px; font-weight: 650; }
+    .planning-basis { margin: 0; }
+    .planning-basis dt { font-weight: 650; font-size: 15px; }
+    .planning-basis dd { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+    .planning-basis dd + dt { margin-top: 14px; }
     .hero-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 38px; }
     .metric { padding-inline: 26px; border-left: 1px solid var(--line); }
     .metric:first-child { padding-left: 0; border: 0; }
@@ -61,21 +64,21 @@
     .metric .metric-value { color: var(--accent); font-size: 40px; font-weight: 750; line-height: 1.25; margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; }
     .metric-value span { font-size: 19px; font-weight: 700; white-space: nowrap; }
     .metric h2 { font-size: 16px; font-weight: 650; margin-top: 6px; }
-    .metric-term { display: inline-block; white-space: nowrap; }
     .metric p { font-size: 14px; color: var(--muted); margin-top: 3px; }
     .metric-caption span { display: block; }
     .metric .metric-basis { margin-top: 7px; font-size: 12px; line-height: 1.6; }
     .section { padding-block: 34px; border-top: 1px solid var(--line); }
     .section-heading { display: flex; align-items: flex-start; gap: 34px; margin-bottom: 26px; }
     .section-heading h2 { font-size: 29px; font-weight: 750; line-height: 1.4; flex: 0 0 195px; }
+    .section-heading h2:only-child { flex-basis: auto; }
     .section-heading > p { border-left: 1px solid var(--line); padding-left: 34px; color: var(--muted); font-size: 15px; max-width: 660px; }
-    .case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+    .case-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
     .case-study { min-width: 0; display: flex; flex-direction: column; }
-    .case-study + .case-study { border-left: 1px solid var(--line); padding-left: 32px; }
+    .case-study + .case-study { border-left: 1px solid var(--line); padding-left: 24px; }
     .case-company { color: var(--accent); font-size: 13px; font-weight: 650; }
     .case-study h3 { font-size: 22px; font-weight: 700; line-height: 1.45; margin-top: 7px; }
     .case-period { color: var(--muted); font-size: 13px; margin-top: 6px; }
-    .case-body { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px 14px; margin: 20px 0 0; font-size: 15px; line-height: 1.75; }
+    .case-body { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 12px; margin: 16px 0 0; font-size: 15px; line-height: 1.75; }
     .case-body dt { color: var(--ink); font-weight: 600; }
     .case-body dd { margin: 0; color: var(--muted); min-width: 0; text-wrap: pretty; }
     .case-study > .text-link { align-self: flex-start; margin-top: auto; padding-top: 16px; }
@@ -87,14 +90,19 @@
     .career-company h3 { font-size: 18px; font-weight: 700; margin-bottom: 5px; }
     .career-company p { color: var(--muted); font-size: 14px; line-height: 1.55; }
     .career-status { color: var(--accent); font-size: 12px; display: inline-block; margin-top: 8px; }
+    .career-status:not(.live) { color: var(--muted); }
+    .career-company [hidden] { display: none; }
     .career-body { padding: 22px 0 22px 38px; min-width: 0; }
     .career-role { color: var(--accent); font-size: 18px; font-weight: 650; margin-bottom: 6px; }
     .career-summary { color: var(--muted); font-size: 15px; max-width: 760px; }
+    .studio-scope { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 16px; margin: 12px 0 0; font-size: 15px; }
+    .studio-scope dd { color: var(--muted); margin: 0; text-wrap: pretty; }
+    .studio-scope dt { font-weight: 600; }
     .sentence { display: block; }
     .keep-phrase { display: inline-block; }
     .sentence + .sentence { margin-top: 4px; }
     .hero-description, .career-summary, .section-heading > p, .projects-note, .project p, .contact-copy, .bullets li { text-wrap: pretty; }
-    .role-path { list-style: none; padding: 0; margin: 5px 0 10px; color: var(--muted); font-size: 14px; }
+    .role-path { list-style: none; padding: 0; margin: 12px 0 0; color: var(--muted); font-size: 14px; }
     .role-path li { display: grid; grid-template-columns: 142px 1fr; column-gap: 16px; }
     .role-path .role-period { font-variant-numeric: tabular-nums; }
     .career-details { margin-top: 12px; }
@@ -110,6 +118,8 @@
     .projects-note { color: var(--muted); font-size: 13px; margin-top: -12px; margin-bottom: 22px; }
     .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
     .project { min-width: 0; display: flex; flex-direction: column; }
+    .finance-project { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: center; gap: 32px; }
+    .finance-project .project-kicker { margin-top: 0; }
     .preview-link { display: block; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--soft); }
     .preview-link:hover { border-color: var(--accent); }
     .preview-link img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
@@ -123,9 +133,16 @@
     .project-context dd + dt { margin-top: 12px; }
     .text-link { color: var(--accent); font-size: 14px; font-weight: 650; display: inline-block; padding-block: 9px; margin-top: 3px; }
     .project > .text-link { align-self: flex-start; margin-top: auto; padding-top: 16px; }
-    .skills-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
-    .skill-group h3 { font-size: 15px; font-weight: 650; margin-bottom: 8px; }
-    .skill-group p { color: var(--muted); font-size: 14px; line-height: 1.85; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+    .skill-group { min-width: 0; }
+    .skill-group + .skill-group { border-left: 1px solid var(--line); padding-left: 32px; }
+    .skill-group h3 { font-size: 20px; color: var(--accent); }
+    .skill-list { margin: 14px 0; font-size: 15px; }
+    .skill-list dt { font-weight: 650; }
+    .skill-list dd { margin: 3px 0 0; color: var(--muted); text-wrap: pretty; }
+    .skill-list dd + dt { margin-top: 12px; }
+    .skill-tools { font-size: 13px; color: var(--muted); text-wrap: pretty; }
+    .skill-tools span { display: block; font-weight: 650; color: var(--ink); }
     .education { display: grid; grid-template-columns: 110px 1fr 1fr; gap: 30px; }
     .education h2 { font-size: 23px; }
     .education-item { border-left: 1px solid var(--line); padding-left: 28px; }
@@ -169,6 +186,14 @@
       .metric h2 { font-size: 15px; }
       .metric p { font-size: 13px; }
     }
+    @media (min-width: 601px) and (max-width: 1000px) {
+      .case-grid { grid-template-columns: 1fr; }
+      .case-study { display: grid; grid-template-columns: minmax(190px, 1fr) minmax(0, 2fr); gap: 0 24px; }
+      .case-study + .case-study { border-left: 0; border-top: 1px solid var(--line); padding: 20px 0 0; }
+      .case-study header { grid-column: 1; grid-row: 1; }
+      .case-study .case-body { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+      .case-study > .text-link { grid-column: 1; margin-top: 0; justify-self: start; }
+    }
     @media (max-width: 820px) {
       .wrap { width: calc(100% - 48px); }
       .site-nav { gap: 16px; }
@@ -186,12 +211,10 @@
       .section-heading > p { padding-left: 24px; }
       .career-row { grid-template-columns: 190px minmax(0, 1fr); }
       .case-grid { gap: 24px; }
-      .case-study + .case-study { padding-left: 24px; }
       .career-company { padding-left: 0; }
       .career-body { padding-left: 28px; }
       .project-grid { gap: 18px; }
       .project h3 { font-size: 16px; }
-      .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .education { grid-template-columns: 90px 1fr 1fr; gap: 18px; }
       .education-item { padding-left: 18px; }
       .contact-inner { align-items: flex-start; }
@@ -207,13 +230,11 @@
       .js .site-nav { display: none; }
       .js .site-nav.is-open { display: flex; }
       .hero { padding-block: 34px 28px; }
-      .hero h1 { font-size: 58px; margin-bottom: 18px; }
+      .hero h1 { font-size: 58px; }
       .hero-title { font-size: 24px; line-height: 1.5; }
-      .hero-description { font-size: 16px; }
-      .hero-description .intro-phrase { display: block; }
-      .hero-role { font-size: 13px; margin-top: 22px; }
-      .hero-role span { display: block; }
-      .hero-role .role-divider { display: none; }
+      .hero-description { font-size: 16px; text-wrap: balance; }
+      .hero-role { font-size: 14px; margin-bottom: 14px; }
+      .hero-role span { display: inline-block; }
       .hero-career { font-size: 13px; margin-top: 7px; }
       .hero-metrics { margin-top: 28px; row-gap: 22px; }
       .metric { padding-inline: 16px; }
@@ -242,16 +263,18 @@
       .career-body { padding: 0 0 20px; }
       .career-role { font-size: 16px; }
       .career-summary { font-size: 14px; }
+      .studio-scope { font-size: 14px; gap: 8px 12px; }
       .role-path { font-size: 13px; }
       .role-path li { grid-template-columns: 130px 1fr; gap: 8px; }
       .detail-topic h4 { font-size: 15px; }
       .projects-note { margin-top: 0; font-size: 12px; }
       .project-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+      .finance-project { grid-template-columns: minmax(0, 1fr); gap: 12px; }
       .project h3 { font-size: 18px; }
       .preview-link { max-width: 520px; }
-      .skills-grid { gap: 22px 18px; }
-      .skill-group h3 { font-size: 14px; }
-      .skill-group p { font-size: 13px; }
+      .skills-grid { grid-template-columns: 1fr; gap: 20px; }
+      .skill-group + .skill-group { border-left: 0; border-top: 1px solid var(--line); padding: 18px 0 0; }
+      .skill-group h3 { font-size: 18px; }
       .education { grid-template-columns: minmax(0, 1fr); gap: 18px; }
       .education-item { padding-left: 0; border: 0; }
       .contact-inner { display: block; }
@@ -264,7 +287,6 @@
       .brand { font-size: 15px; }
       .nav-inner > .contact-link { padding: 6px 10px; }
       .mobile-toggle { width: 40px; height: 40px; padding: 8px; }
-      .skills-grid { grid-template-columns: minmax(0, 1fr); }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
@@ -273,60 +295,84 @@
   <a class="skip" href="#main">본문으로 이동</a>
   <header class="site-header"><div class="wrap nav-inner">
     <a class="brand" href="#about" aria-label="전수민 포트폴리오 처음으로">전수민 <span>/</span> Portfolio</a>
-    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴"><a href="#about">소개</a><a href="#cases">성과</a><a href="#experience">경력</a><a href="#projects">산출물</a><a href="#skills">스킬</a></nav>
+    <nav class="site-nav" id="site-nav" aria-label="주요 메뉴"><a href="#about">소개</a><a href="#cases">성과</a><a href="#experience">경력</a><a href="#skills">역량</a><a href="#projects">산출물</a></nav>
     <a class="contact-link" href="#contact">연락하기 <span aria-hidden="true">→</span></a>
     <button class="mobile-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav" title="메뉴 열기"><span></span><span></span><span></span></button>
   </div></header>
   <main id="main" tabindex="-1">
     <section class="hero wrap" id="about" aria-labelledby="hero-name">
-      <p class="eyebrow">BUSINESS OPERATIONS</p>
+      <p class="eyebrow">STRATEGY PLANNING &amp; BUSINESS OPERATIONS</p>
       <div class="hero-grid"><div>
         <h1 id="hero-name">전수민</h1>
-        <p class="hero-title"><span>손익 관리와</span> <span>고객 경험 개선을</span> 이끄는 <span class="hero-position">사업운영 리더.</span></p>
-        <p class="hero-description"><span><span class="intro-phrase">영업 성과 관리와 고객 유지부터</span> <span class="intro-phrase">손익 전망, 현장 표준화까지</span> <span class="intro-phrase">운영 과제를 수행해 왔습니다.</span></span> <span><span class="intro-phrase">현재 오토스테이에서 손익 예측과</span> <span class="intro-phrase">운영 시스템 구축을 맡아</span> <span class="intro-phrase">기획부터 현장 적용까지 주도합니다.</span></span></p>
-        <p class="hero-role"><span>오토스테이 사업운영 팀장</span><span class="role-divider"> / </span><span>패스트파이브 영업 및 사업운영 팀장</span></p>
-        <p class="hero-career">총 경력 <span data-career-total>7년 8개월</span></p>
-      </div><aside class="hero-aside" aria-label="업무 접근 방식"><p>데이터로 문제를 정의하고<br>사람과 프로세스로<br>지속 가능한 변화를 만듭니다.</p><p class="aside-label">OPERATIONS<br>PEOPLE<br>SUSTAINABLE GROWTH</p></aside></div>
-      <div class="hero-metrics" aria-label="핵심 성과와 구축 경험">
-        <div class="metric"><p class="metric-value">4<span>개 영역</span></p><h2>통합 운영 매뉴얼 재설계</h2><p class="metric-caption"><span>오토스테이</span><span>사업운영 팀장</span></p><p class="metric-basis"><span data-career-period="autostay">2026.01 - 현재</span></p></div>
+        <p class="hero-role"><span data-studio-label>2026년 12월 합류 예정:</span> <span>꾸욱꾸욱 스튜디오 전략기획 실장</span></p>
+        <p class="hero-title"><span>프로젝트의 투자 가치와</span> <span class="hero-position">팀의 실행 역량을</span> <span>함께 봅니다.</span></p>
+        <p class="hero-description">애니메이션 스튜디오의 사업 방향을 세우고, <span class="keep-phrase">투자 검토와 IR,</span> <span class="keep-phrase">부동산 개발을</span> <span data-studio-remit>맡을 예정입니다.</span></p>
+        <p class="hero-career">총 경력 <span data-career-total>7년 9개월</span></p>
+        <p class="hero-career" data-career-snapshot>재직 정보는 2026년 11월 기준입니다.</p>
+      </div><aside class="hero-aside" aria-label="관련 경험과 전공"><p class="aside-label">관련 경험과 전공</p><dl class="planning-basis">
+        <dt>콘텐츠 제작 현장</dt><dd>JYP 뮤직비디오 촬영 운영 지원</dd>
+        <dt>공간 사업과 전공</dt><dd>공유오피스 영업 및 운영<br>주거환경학 전공</dd>
+      </dl></aside></div>
+      <div class="hero-metrics" role="group" aria-label="오토스테이와 패스트파이브의 기획 및 운영 성과">
+        <div class="metric"><p class="metric-value">3<span>개 시나리오</span></p><h2>직영점 연간 손익 전망</h2><p class="metric-caption"><span>오토스테이</span><span>사업운영 팀장</span></p><p class="metric-basis"><span data-career-period="autostay">2026.01 - 현재</span></p></div>
+        <div class="metric"><p class="metric-value">90<span>% 이상</span></p><h2>분기별 매출 목표 달성률</h2><p class="metric-caption"><span>패스트파이브</span><span>영업전략 파트장</span></p><p class="metric-basis">재임 2022.01 - 2022.12</p></div>
+        <div class="metric"><p class="metric-value">10<span>% 이상 증가</span></p><h2>담당 팀 매출</h2><p class="metric-caption"><span>패스트파이브</span><span>영업전략 파트장</span></p><p class="metric-basis">재임 2022.01 - 2022.12</p></div>
         <div class="metric"><p class="metric-value">20<span>% 감소</span></p><h2>담당 팀 고객 이탈률</h2><p class="metric-caption"><span>패스트파이브</span><span>사업운영 팀장</span></p><p class="metric-basis">재임 2023.01 - 2024.01</p></div>
-        <div class="metric"><p class="metric-value">10<span>% 증가</span></p><h2>담당 팀 월 반복 <span class="metric-term">매출(MRR)</span></h2><p class="metric-caption"><span>패스트파이브</span><span>사업운영 팀장</span></p><p class="metric-basis">재임 2023.01 - 2024.01</p></div>
-        <div class="metric"><p class="metric-value">10<span>% 이상 증가</span></p><h2>팀 매출</h2><p class="metric-caption"><span>패스트파이브</span><span>전략 파트장</span></p><p class="metric-basis">재임 2022.01 - 2022.12</p></div>
       </div>
     </section>
     <section class="section wrap" id="cases" aria-labelledby="cases-title">
-      <div class="section-heading"><h2 id="cases-title">대표 성과 및 구축 사례</h2><p><span class="sentence">손익 전망과 구독 수익성, 고객 유지와 매출 성장.</span><span class="sentence">각 과제에서 맡은 역할과 실행 내용을 소개합니다.</span></p></div>
+      <div class="section-heading"><h2 id="cases-title">대표 성과 사례</h2><p><span class="sentence">수익성은 상품 구성에, 매출 전망은 분기 계획에 반영했습니다.</span> <span class="sentence">실행은 팀 매출과 고객 유지 지표로 점검했습니다.</span></p></div>
       <div class="case-grid">
         <article class="case-study" aria-labelledby="operations-case-title">
-          <p class="case-company">오토스테이</p>
-          <h3 id="operations-case-title">손익 전망과 구독 수익성 관리</h3>
-          <p class="case-period">사업운영 팀장 / <span data-career-period="autostay">2026.01 - 현재</span></p>
+          <header><p class="case-company">사업성 검토 / 오토스테이</p>
+            <h3 id="operations-case-title">손익 전망과 구독 상품 구성</h3>
+            <p class="case-period">사업운영 팀장 / <span data-career-period="autostay">2026.01 - 현재</span></p></header>
           <dl class="case-body">
-            <dt>과제</dt><dd>직영점의 손익 전망 수립과 구독 플랜별 수익성 분석을 맡았습니다.</dd>
-            <dt>실행</dt><dd><span class="sentence">확정 실적과 지점별 매출 패턴, 비용 구조를 반영해 세 가지 시나리오의 연간 손익 전망을 수립했습니다.</span><span class="sentence">손익 예측(FCST)과 운영 KPI 추적 체계를 구축했습니다.</span></dd>
-            <dt>적용</dt><dd><span class="sentence">ALL PASS와 단독 PASS의 수익성 차이를 분석했습니다.</span><span class="sentence">상품 구성 조정안을 수립해 실행했습니다.</span></dd>
+            <dt>전망</dt><dd>지점별 실적과 비용 구조를 반영해 기준, 하방, 상방 시나리오별로 연간 손익을 전망했습니다.</dd>
+            <dt>판단</dt><dd>ALL PASS와 단독 PASS의 수익성을 비교해 상품 구성 조정안을 마련했습니다.</dd>
+            <dt>실행</dt><dd>조정안을 실행하고, 손익 예측과 운영 KPI 추적 체계를 구축했습니다.</dd>
           </dl>
           <a class="text-link" href="#autostay-career">오토스테이 경력 보기 <span aria-hidden="true">→</span></a>
         </article>
-        <article class="case-study" aria-labelledby="retention-case-title">
-          <p class="case-company">패스트파이브</p>
-          <h3 id="retention-case-title">CRM 기반 고객 유지와 성장</h3>
-          <p class="case-period">사업운영 팀장 / 2023.01 - 2024.01</p>
+        <article class="case-study" aria-labelledby="sales-case-title">
+          <header><p class="case-company">영업전략 / 패스트파이브</p>
+            <h3 id="sales-case-title">매출 전망과 분기 영업 계획</h3>
+            <p class="case-period">영업전략 파트장 / 2022.01 - 2022.12</p></header>
           <dl class="case-body">
-            <dt>과제</dt><dd>고객 이탈을 줄이고 담당 팀의 반복 매출을 성장시키는 리텐션 전략을 기획했습니다.</dd>
-            <dt>실행</dt><dd><span class="sentence">CRM과 서비스 이용 데이터, 고객 만족도와 VOC를 분석해 개선 우선순위를 정했습니다.</span><span class="sentence">재계약 파이프라인을 관리하고 고객별 이탈 방지 활동을 실행했습니다.</span></dd>
-            <dt>결과</dt><dd><span class="sentence">담당 팀 고객 이탈률 20% 감소와 월 반복 매출(MRR) 10% 증가를 이끌었습니다.</span><span class="sentence">고객 정보와 재계약 파이프라인 관리로 전사 재계약률 90% 달성에 기여했습니다.</span></dd>
+            <dt>계획</dt><dd>연간 매출을 전망하고 분기별 영업 실행 계획을 세웠습니다.</dd>
+            <dt>실행</dt><dd>매니저별 매출과 전환 데이터를 코칭에 활용하고, 매주 영업 KPI를 점검했습니다.</dd>
+            <dt>결과</dt><dd>분기별 매출 목표 달성률을 90% 이상 유지했고, 팀 매출은 10% 이상 늘었습니다.</dd>
+          </dl>
+          <a class="text-link" href="#fastfive-career">패스트파이브 경력 보기 <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="case-study" aria-labelledby="retention-case-title">
+          <header><p class="case-company">사업운영 / 패스트파이브</p>
+            <h3 id="retention-case-title">고객 유지와 반복 매출 성장</h3>
+            <p class="case-period">사업운영 팀장 / 2023.01 - 2024.01</p></header>
+          <dl class="case-body">
+            <dt>진단</dt><dd>CRM과 서비스 이용 기록, 고객 의견을 분석해 고객 이탈 방지 과제의 우선순위를 정했습니다.</dd>
+            <dt>실행</dt><dd>재계약 진행 상황을 추적하고 고객별로 이탈 방지 활동을 실행했습니다.</dd>
+            <dt>결과</dt><dd>담당 팀 고객 이탈률은 20% 감소했고 월 반복 매출(MRR)은 10% 증가했습니다.</dd>
           </dl>
           <a class="text-link" href="#fastfive-career">패스트파이브 경력 보기 <span aria-hidden="true">→</span></a>
         </article>
       </div>
     </section>
     <section class="section wrap" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><h2 id="experience-title">경력 흐름</h2><p>영업과 사업운영, 현장 운영을 거치며<br><span class="keep-phrase">데이터와 현장을 연결하는</span> <span class="keep-phrase">운영 리더로 성장했습니다.</span></p></div>
-      <p class="career-basis">총 <span data-company-count>4</span>개 회사 / <span data-career-month>2026.10</span> 기준 / 입사월과 퇴사월 포함</p>
+      <div class="section-heading"><h2 id="experience-title">경력 흐름</h2><p>콘텐츠 촬영 현장과 리테일 영업을 경험한 뒤, 공유오피스의 영업 계획과 구독 사업의 손익 전망을 맡았습니다.</p></div>
+      <p class="career-basis">재직 이력 <span data-company-count>4</span>개 회사 / <span data-career-month>2026.11</span> 기준 / 입사월과 퇴사월 포함</p>
+      <div class="career-row" id="studio-career">
+        <div class="career-company"><h3>꾸욱꾸욱 스튜디오</h3><p data-career-period="studio">2026.12</p><p data-career-duration="studio" hidden></p><span class="career-status" data-career-status="studio">합류 예정</span></div>
+        <div class="career-body"><p class="career-role">전략기획 실장</p><p class="detail-period">애니메이션 영화 및 비디오물 제작사</p>
+          <dl class="studio-scope" aria-label="전략기획 실장 담당 범위">
+            <dt>전사 전략기획</dt><dd>프로젝트의 투자 가치와 제작팀의 실행 역량을 고려해 스튜디오의 사업 방향 수립</dd>
+            <dt>투자 및 개발</dt><dd>투자안 검토, 투자자 소통(IR), 부동산 개발</dd>
+          </dl>
+        </div>
+      </div>
       <div class="career-row current" id="autostay-career">
-        <div class="career-company"><h3>오토스테이</h3><p data-career-period="autostay">2026.01 - 현재</p><p data-career-duration="autostay">10개월</p><span class="career-status live" data-career-status="autostay">재직 중</span></div>
-        <div class="career-body"><p class="career-role">사업운영 팀장</p><p class="career-summary"><span class="sentence">직영점의 손익과 운영 KPI를 관리하고, 고객 경험 개선과 현장 운영 표준화를 담당합니다.</span> <span class="sentence">손익 예측 체계와 운영 시스템의 기획부터 현장 적용까지 전 과정을 주도했습니다.</span></p>
+        <div class="career-company"><h3>오토스테이</h3><p data-career-period="autostay">2026.01 - 현재</p><p data-career-duration="autostay">11개월</p><span class="career-status live" data-career-status="autostay">재직 중 (2026.11까지)</span></div>
+        <div class="career-body"><p class="career-role">사업운영 팀장</p><p class="career-summary"><span class="sentence">지점별 매출과 비용으로 연간 손익을 예측하고, 구독 플랜별 수익성을 비교해 상품 구성을 조정했습니다.</span> <span class="sentence">가동률과 해지율의 측정 기준을 정하고 운영 KPI, CS, Weather Ops 대시보드를 현장에 적용했습니다.</span></p>
           <details class="career-details"><summary>오토스테이 상세 경력</summary><div class="detail-content"><p class="detail-period">사업운영팀 / 정규직</p><div class="detail-topic"><h4>1. 손익 전망 및 구독 수익성 관리</h4><ul class="bullets">
               <li>확정 실적과 지점별 매출 패턴, 비용 구조를 반영한 손익 예측(FCST) 체계 구축</li>
               <li>기준, 하방, 상방 시나리오별 연간 손익 전망 수립</li>
@@ -353,21 +399,21 @@
       <div class="career-row" id="fastfive-career">
         <div class="career-company"><h3>패스트파이브</h3><p data-career-period="fastfive">2019.07 - 2024.01</p><p data-career-duration="fastfive">4년 7개월</p></div>
         <div class="career-body"><p class="career-role">영업 및 사업운영 팀장</p>
-          <ol class="role-path" aria-label="패스트파이브 역할 변화"><li><span class="role-period">2019.07 - 2021.12</span><span>영업 및 운영 매니저</span></li><li><span class="role-period">2022.01 - 2022.12</span><span>전략 파트장</span></li><li><span class="role-period">2023.01 - 2024.01</span><span>사업운영 팀장</span></li></ol>
-          <p class="career-summary"><span class="sentence">영업 및 운영 매니저 재임 시 2020년 전사 매출 기여 1위, 2021년 전사 계약률 1위를 달성했습니다.</span> <span class="sentence">전략 파트장으로 CRM 기반 코칭을 운영해 팀 매출을 10% 이상 늘렸습니다.</span> <span class="sentence">사업운영 팀장으로 고객 유지와 반복 매출 성장을 관리했습니다.</span></p>
-          <details class="career-details"><summary>패스트파이브 상세 경력</summary><div class="detail-content"><p class="detail-period">정규직</p><div class="detail-topic"><h4>공유오피스그룹 사업운영팀 / 사업운영 팀장</h4><p class="detail-period">2023.01 - 2024.01</p><ul class="bullets">
+          <p class="career-summary"><span class="sentence">영업전략 파트장으로 연간 매출을 전망하고 분기 계획과 주간 성과 점검을 맡았습니다.</span> <span class="sentence">사업운영 팀장으로 재계약을 관리하고 담당 팀의 고객 이탈률을 낮췄습니다.</span></p>
+          <ol class="role-path" aria-label="패스트파이브 역할 변화"><li><span class="role-period">2019.07 - 2021.12</span><span>영업 및 운영 매니저</span></li><li><span class="role-period">2022.01 - 2022.12</span><span>영업전략 파트장</span></li><li><span class="role-period">2023.01 - 2024.01</span><span>사업운영 팀장</span></li></ol>
+          <details class="career-details"><summary>패스트파이브 상세 경력</summary><div class="detail-content"><p class="detail-period">정규직</p><div class="detail-topic"><h4>세일즈그룹 MA혁신팀 전략파트 / 영업전략 파트장</h4><p class="detail-period">2022.01 - 2022.12</p><ul class="bullets">
+              <li>연간 매출 전망과 분기별 실행 계획을 수립하고 분기별 매출 목표 달성률 90% 이상 유지</li>
+              <li>매니저별 매출과 전환 데이터를 분석하고 CRM 기반 코칭을 운영해 팀 매출 10% 이상 증가</li>
+              <li>Salesforce 도입을 주도하고 고객 데이터 관리 기준을 정비해 영업 진행 현황의 가시성 개선</li>
+              <li>영업 프로세스와 주간 성과 검토 체계 구축 및 영업 KPI와 실행 과제 관리</li>
+              <li>신규 입사자 OJT와 성과 피드백 절차를 설계하고 운영해 온보딩 및 코칭 체계 표준화</li>
+            </ul></div>
+<div class="detail-topic"><h4>공유오피스그룹 사업운영팀 / 사업운영 팀장</h4><p class="detail-period">2023.01 - 2024.01</p><ul class="bullets">
               <li>CRM과 서비스 이용 데이터를 바탕으로 리텐션 전략을 기획하고 실행해 담당 팀 고객 이탈률 20% 감소, MRR 10% 증가</li>
               <li>Salesforce와 Pipedrive 기반 재계약 파이프라인 및 고객 정보 관리로 전사 재계약률 90% 달성에 기여</li>
               <li>고객 만족도와 VOC를 분석해 고객 경험 지표와 개선 우선순위를 정하고 고객별 이탈 방지 활동 실행</li>
               <li>Service Cloud와 Zendesk의 고객 응대 데이터를 분석해 서비스 개선 과제를 도출하는 업무 절차 구축</li>
               <li>신규 및 기존 서비스 매뉴얼 전면 개편 및 Notion과 Google Workspace 기반 SOP 관리</li>
-            </ul></div>
-<div class="detail-topic"><h4>세일즈그룹 MA혁신팀 전략파트 / 전략 파트장</h4><p class="detail-period">2022.01 - 2022.12</p><ul class="bullets">
-              <li>매니저별 매출과 전환 데이터를 분석하고 CRM 기반 코칭을 운영해 팀 매출 10% 이상 증가</li>
-              <li>연간 매출 전망과 분기별 실행 계획을 수립하고 분기별 매출 목표 달성률 90% 이상 유지</li>
-              <li>Salesforce 도입을 주도하고 고객 데이터 관리 기준을 정비해 영업 진행 현황의 가시성 개선</li>
-              <li>영업 프로세스와 주간 성과 검토 체계 구축 및 영업 KPI와 실행 과제 관리</li>
-              <li>신규 입사자 OJT와 성과 피드백 절차를 설계하고 운영해 온보딩 및 코칭 체계 표준화</li>
             </ul></div>
 <div class="detail-topic"><h4>공유오피스그룹 사업운영팀 / 영업 및 운영 매니저</h4><p class="detail-period">2019.07 - 2021.12</p><ul class="bullets">
               <li>2020년 전사 매출 기여 1위, 2021년 전사 계약률 1위 달성 및 고객 요구사항 분석, 제안과 계약 협상 수행</li>
@@ -379,7 +425,7 @@
       </div>
       <div class="career-row">
         <div class="career-company"><h3>인동에프엔</h3><p data-career-period="indong">2017.05 - 2019.02</p><p data-career-duration="indong">1년 10개월</p></div>
-        <div class="career-body"><p class="career-role">영업관리 사원</p><p class="career-summary"><span class="sentence">아울렛 채널의 매출과 판매 현황을 분석해 시즌별 판매 전략 수립을 지원했습니다.</span> <span class="sentence">재고 소진 프로모션을 기획하고 매출 및 재고 보고서를 작성했습니다.</span></p>
+        <div class="career-body"><p class="career-role">영업 매니저</p><p class="career-summary"><span class="sentence">아울렛 상품별 판매 추이를 분석해 시즌 판매 전략 수립을 지원했습니다.</span> <span class="sentence">이월 재고를 바탕으로 재고 소진 프로모션을 기획하고 운영했습니다.</span></p>
           <details class="career-details"><summary>인동에프엔 상세 경력</summary><div class="detail-content"><p class="detail-period">영업본부 아울렛팀 / 정규직</p><div class="detail-topic"><h4>영업본부 아울렛팀</h4><ul class="bullets">
               <li>아울렛 채널의 주간 매출과 카테고리별 판매 실적 분석</li>
               <li>Excel 기반 매출 및 재고 보고서 작성과 시즌별 판매 전략 수립 지원</li>
@@ -389,7 +435,7 @@
       </div>
       <div class="career-row">
         <div class="career-company"><h3>JYP</h3><p data-career-period="jyp">2016.04 - 2016.08</p><p data-career-duration="jyp">5개월</p></div>
-        <div class="career-body"><p class="career-role">운영 매니저</p><p class="career-summary"><span class="sentence">GOT7 해외 행사와 콘텐츠 촬영의 일정 및 현장 동선을 조율했습니다.</span> <span class="sentence">현지 관계자와 아티스트 스태프 간 협의를 통해 행사 운영을 지원했습니다.</span></p>
+        <div class="career-body"><p class="career-role">운영 매니저</p><p class="career-summary"><span class="sentence">GOT7의 뮤직비디오와 앨범 재킷 촬영에서 일정과 현장 동선을 조율했습니다.</span> <span class="sentence">해외 기자회견과 팬미팅에서는 현지 관계자, 아티스트 스태프와 함께 행사 운영을 지원했습니다.</span></p>
           <details class="career-details"><summary>JYP 상세 경력</summary><div class="detail-content"><p class="detail-period">제이와이피엔터테인먼트 / 아티스트본부 매니지먼트팀 / 정규직</p><div class="detail-topic"><h4>아티스트본부 매니지먼트팀</h4><ul class="bullets">
               <li>GOT7 태국 광고 기자회견과 팬미팅에서 현지 관계자 및 아티스트 스태프 간 협의와 팬 동선 조율 등 행사 운영 지원</li>
               <li>뮤직비디오, 앨범 재킷, 디지털 싱글 촬영의 일정과 출연진 및 스태프의 현장 동선을 관리하며 촬영 운영 지원</li>
@@ -397,34 +443,51 @@
         </div>
       </div>
     </section>
-    <section class="section wrap" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title">대표 산출물</h2><p><span class="sentence">지점 성과, 고객 응대와 기상 위험을 관리하기 위해 구축한 대시보드입니다.</span><span class="sentence">기획과 지표 설계부터 구현, 현장 적용까지 직접 맡았습니다.</span></p></div>
-      <p class="projects-note"><span class="sentence">개인정보와 내부 수치는 비식별 가상 데이터로 대체했습니다.</span> <span class="sentence">데모 수치는 <span class="keep-phrase">실제 성과를 나타내지 않습니다.</span></span></p>
-      <div class="project-grid">
-        <article class="project"><a class="preview-link" href="https://soomin-portfolio-ops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="운영 KPI 대시보드 데모, 새 창"><img src="assets/ops-preview.jpg?v=20261002-2" width="1265" height="712" loading="lazy" alt="운영 KPI 데모의 매출 콕핏, 지점 운영 스코어와 구독 성장 그래프"></a>
-          <div class="project-kicker">01 / OPERATIONS</div><h3>운영 KPI 대시보드</h3><dl class="project-context"><dt>설계 초점</dt><dd>매출, MRR, 가동률, 객단가와 이탈률을 같은 기준으로 비교할 수 있도록 구성했습니다.</dd><dt>운영 활용</dt><dd><span class="sentence">지점별 성과와 순매출 목표 달성률로 우선 점검 지점을 정합니다.</span><span class="sentence">할인과 환불 현황을 함께 검토해 개선 과제를 정합니다.</span></dd></dl><a class="text-link" href="https://soomin-portfolio-ops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="운영 KPI 대시보드 데모 보기, 새 창">데모 보기 <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="project"><a class="preview-link" href="https://soomin-portfolio-cs.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="채널톡 CS 대시보드 데모, 새 창"><img src="assets/cs-preview.jpg?v=20261002-2" width="1265" height="712" loading="lazy" alt="채널톡 CS 데모의 우선 처리 큐, 상담 추이와 요일 및 시간대 히트맵"></a>
-          <div class="project-kicker">02 / CUSTOMER SUPPORT</div><h3>채널톡 CS 대시보드</h3><dl class="project-context"><dt>설계 초점</dt><dd>상담 지연과 VOC, 담당자별 상담 현황을 함께 확인하고 대응 우선순위를 정할 수 있도록 구성했습니다.</dd><dt>운영 활용</dt><dd><span class="sentence">장기 지연과 미처리 상담을 먼저 확인하고 담당자별 대응 과제를 정합니다.</span><span class="sentence">반복 VOC를 서비스 개선 과제로 연결합니다.</span></dd></dl><a class="text-link" href="https://soomin-portfolio-cs.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="채널톡 CS 대시보드 데모 보기, 새 창">데모 보기 <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="project"><a class="preview-link" href="https://soomin-portfolio-weatherops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Weather Ops 대시보드 데모, 새 창"><img src="assets/weatherops-preview.jpg?v=20261002-2" width="1265" height="712" loading="lazy" alt="Weather Ops 데모의 우선 확인 큐와 지점별 기상, AS 및 회복 상태 매트릭스"></a>
-          <div class="project-kicker">03 / WEATHER OPERATIONS</div><h3>Weather Ops 대시보드</h3><dl class="project-context"><dt>설계 초점</dt><dd>기상 위험과 현장 조치, AS 진행 및 설비 복구, 세차 처리대수와 매출 회복 현황을 함께 확인할 수 있도록 구성했습니다.</dd><dt>운영 활용</dt><dd><span class="sentence">현장 대응과 설비 점검이 필요한 지점을 먼저 확인합니다.</span><span class="sentence">세차 처리대수와 매출 회복 추이를 살펴보고, CRM 후속 조치의 실행 가능 여부를 판단합니다.</span></dd></dl><a class="text-link" href="https://soomin-portfolio-weatherops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Weather Ops 대시보드 데모 보기, 새 창">데모 보기 <span aria-hidden="true">→</span></a>
-        </article>
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><h2 id="skills-title">업무 역량과 도구</h2></div>
+      <div class="skills-grid">
+        <div class="skill-group"><h3>전략기획</h3><dl class="skill-list">
+          <dt>투자 검토와 IR</dt><dd>콘텐츠 프로젝트의 예상 손익은 어떤 가정에 근거하는지, 제작팀이 계획을 수행할 수 있는지를 투자 판단과 투자자 설명의 기준으로 삼습니다.</dd>
+          <dt>손익 전망과 사업성 검토</dt><dd>매출과 비용 가정에 따라 연간 손익이 어떻게 달라지는지 살피고, 상품별 수익성을 비교해 구성을 조정합니다.</dd>
+          <dt>사업계획과 성과 보고</dt><dd>연간 매출 전망을 분기별 실행 계획으로 나누고 목표 대비 실적을 점검합니다.</dd>
+        </dl><p class="skill-tools"><span>분석 및 보고</span> Excel, PowerPoint</p></div>
+        <div class="skill-group"><h3>사업운영</h3><dl class="skill-list">
+          <dt>매출과 고객 유지</dt><dd>CRM에서 영업 전환과 재계약 진행 상황을 확인하고, 고객별 이탈 방지 활동과 팀 코칭에 활용합니다.</dd>
+          <dt>현장 표준화와 리스크 관리</dt><dd>운영 KPI와 도급사 품질 기준을 정하고, 대시보드와 현장 매뉴얼로 점검합니다.</dd>
+        </dl><p class="skill-tools"><span>고객 및 현장 관리</span> Salesforce, Pipedrive, Zendesk, Notion, Slack Canvas</p></div>
       </div>
     </section>
-    <section class="section wrap" id="skills" aria-labelledby="skills-title">
-      <div class="section-heading"><h2 id="skills-title">업무 역량과 도구</h2><p><span class="sentence">손익 분석과 고객 관리, 현장 운영과 팀 성과 관리에 활용한 역량입니다.</span><span class="sentence">업무 목적에 맞는 도구를 사용하고 실행 기준을 정립합니다.</span></p></div>
-      <div class="skills-grid">
-        <div class="skill-group"><h3>손익과 성과 관리</h3><p><span class="keep-phrase">손익 관리,</span> <span class="keep-phrase">구독 수익성 분석</span><br><span class="keep-phrase">손익 예측(FCST),</span> <span class="keep-phrase">시나리오 분석</span><br><span class="keep-phrase">KPI 체계 설계,</span> <span class="keep-phrase">운영 계획</span><br><span class="keep-phrase">데이터 분석,</span> <span class="keep-phrase">성과 리포팅</span><br>운영 대시보드 설계</p></div>
-        <div class="skill-group"><h3>CRM과 고객 유지</h3><p>Salesforce, Pipedrive<br><span class="keep-phrase">Service Cloud,</span> <span class="keep-phrase">Zendesk</span><br>재계약 파이프라인 관리<br><span class="keep-phrase">VOC 분석,</span> <span class="keep-phrase">고객별 이탈 방지</span></p></div>
-        <div class="skill-group"><h3>운영 표준화와 리더십</h3><p><span class="keep-phrase">SOP 설계,</span> <span class="keep-phrase">운영 매뉴얼</span><br><span class="keep-phrase">도급사 SLA,</span> <span class="keep-phrase">품질 감사</span><br>도급사 리스크 관리<br><span class="keep-phrase">영업 코칭, OJT,</span> <span class="keep-phrase">성과 검토</span></p></div>
-        <div class="skill-group"><h3>협업과 보고</h3><p>Notion, Slack Canvas<br>Google Workspace<br>Microsoft 365<br>Excel, PowerPoint</p></div>
-      </div>
+    <section class="wrap" id="projects" aria-label="대표 산출물">
+      <section class="section" aria-labelledby="strategy-projects-title">
+        <div class="section-heading"><h2 id="strategy-projects-title">전략기획 산출물</h2></div>
+        <article class="project finance-project" aria-labelledby="finread-title">
+          <a class="preview-link" href="https://googgoog-finread.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Finread 공개 도구, 새 창"><img src="assets/finread-preview.jpg" width="1280" height="720" loading="lazy" alt="Finread의 DART 회사 검색과 사업연도, 별도 및 연결 재무제표 선택 화면"></a>
+          <div><div class="project-kicker">01 / FINANCIAL ANALYSIS</div><h3 id="finread-title">Finread | 회사 재무 읽기</h3>
+            <dl class="project-context"><dt>분석 자료</dt><dd>DART 사업보고서와 감사보고서의 별도 또는 연결 재무제표</dd><dt>검토 관점</dt><dd>이익과 영업현금흐름이 전년보다 어떻게 달라졌는지 비교하고, 주요 금액을 공시 원문과 대조합니다.</dd></dl>
+            <a class="text-link" href="https://googgoog-finread.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Finread 열기, 새 창">Finread 열기 <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </section>
+      <section class="section" aria-labelledby="projects-title">
+        <div class="section-heading"><h2 id="projects-title">사업운영 산출물</h2><p><span class="sentence">오토스테이에서 지점 성과, 고객 응대, 기상 위험을 점검하기 위해 만든 대시보드입니다.</span> <span class="sentence">지표 설계부터 구현과 현장 적용까지 직접 맡았습니다.</span></p></div>
+        <p class="projects-note"><span class="sentence">개인정보와 내부 수치는 비식별 가상 데이터로 대체했습니다.</span> <span class="sentence">데모 수치는 <span class="keep-phrase">실제 성과를 나타내지 않습니다.</span></span></p>
+        <div class="project-grid">
+          <article class="project"><a class="preview-link" href="https://soomin-portfolio-ops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="운영 KPI 대시보드 데모, 새 창"><img src="assets/ops-preview.jpg?v=20261002-2" width="1265" height="712" loading="lazy" alt="운영 KPI 데모의 매출 콕핏, 지점 운영 스코어와 구독 성장 그래프"></a>
+            <div class="project-kicker">02 / OPERATIONS</div><h3>운영 KPI 대시보드</h3><dl class="project-context"><dt>점검 지표</dt><dd>매출, MRR, 가동률, 객단가, 이탈률</dd><dt>운영 판단</dt><dd><span class="sentence">지점별 성과와 순매출 목표 달성률을 보고 먼저 점검할 지점을 정합니다.</span><span class="sentence">할인과 환불 내역을 함께 살펴 개선 과제를 좁힙니다.</span></dd></dl><a class="text-link" href="https://soomin-portfolio-ops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="운영 KPI 대시보드 데모 보기, 새 창">데모 보기 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="project"><a class="preview-link" href="https://soomin-portfolio-cs.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="채널톡 CS 대시보드 데모, 새 창"><img src="assets/cs-preview.jpg?v=20261002-2" width="1265" height="712" loading="lazy" alt="채널톡 CS 데모의 우선 처리 큐, 상담 추이와 요일 및 시간대 히트맵"></a>
+            <div class="project-kicker">03 / CUSTOMER SUPPORT</div><h3>채널톡 CS 대시보드</h3><dl class="project-context"><dt>점검 지표</dt><dd>상담 지연, 미처리 상담, 담당자별 상담 현황, 고객 의견(VOC)</dd><dt>운영 판단</dt><dd>오래된 미처리 상담부터 대응 순서를 정하고, 반복되는 문의는 서비스 개선 과제로 정리합니다.</dd></dl><a class="text-link" href="https://soomin-portfolio-cs.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="채널톡 CS 대시보드 데모 보기, 새 창">데모 보기 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="project"><a class="preview-link" href="https://soomin-portfolio-weatherops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Weather Ops 대시보드 데모, 새 창"><img src="assets/weatherops-preview.jpg?v=20261002-2" width="1265" height="712" loading="lazy" alt="Weather Ops 데모의 우선 확인 큐와 지점별 기상, AS 및 회복 상태 매트릭스"></a>
+            <div class="project-kicker">04 / WEATHER OPERATIONS</div><h3>Weather Ops 대시보드</h3><dl class="project-context"><dt>점검 지표</dt><dd>기상 위험, 현장 조치와 설비 복구, 세차 처리대수와 매출 회복 추이</dd><dt>운영 판단</dt><dd>현장 대응이 급한 지점을 가려내고, 세차량과 매출이 회복되는지 보고 CRM 후속 조치 여부를 판단합니다.</dd></dl><a class="text-link" href="https://soomin-portfolio-weatherops.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Weather Ops 대시보드 데모 보기, 새 창">데모 보기 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
     </section>
     <section class="section wrap" aria-labelledby="education-title"><div class="education"><h2 id="education-title">학력</h2><div class="education-item"><h3>전북대학교</h3><p>주거환경학과 / 졸업</p><p>2009.03 - 2016.08</p></div><div class="education-item"><h3>영국 셰필드대학교</h3><p>교환학생 파견</p><p>2014.03 - 2014.08</p></div></div><details class="education-more"><summary>기타 학력과 언어</summary><div>완산고등학교 / 인문계 졸업 / 2006.03 - 2009.02<br>한국어 / 모국어, 영어 / 일상 회화</div></details></section>
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><h2 id="contact-title">함께 더 나은 운영을 만듭니다.</h2><p class="contact-copy"><span class="sentence">손익과 고객 데이터를 분석해 개선 과제를 정하고 팀과 현장의 실행을 이끕니다.</span> <span class="sentence">사업운영, 고객 경험, 영업 전략과 팀 성과 관리 분야의 채용 제안과 협업 문의를 기다립니다.</span></p></div><div class="contact-actions"><a class="contact-link" data-email-contact href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=smjuun%40gmail.com" target="_blank" rel="noopener noreferrer">이메일 보내기 <span aria-hidden="true">→</span></a><a data-email-contact href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=smjuun%40gmail.com" target="_blank" rel="noopener noreferrer">smjuun@gmail.com</a><a href="tel:+821074577959">+82 10 7457 7959</a></div></div></section>
+    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><h2 id="contact-title">제안 및 문의</h2><p class="contact-copy">전략기획과 사업운영 분야의 채용 제안이나 협업 문의는 이메일로 부탁드립니다.</p></div><div class="contact-actions"><a class="contact-link" data-email-contact href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=smjuun%40gmail.com" target="_blank" rel="noopener noreferrer">이메일 보내기 <span aria-hidden="true">→</span></a><a data-email-contact href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=smjuun%40gmail.com" target="_blank" rel="noopener noreferrer">smjuun@gmail.com</a><a href="tel:+821074577959">+82 10 7457 7959</a></div></div></section>
   </main>
-  <footer class="wrap footer-inner"><span>© <span data-current-year>2026</span> 전수민 / Portfolio</span><span>Business Operations</span></footer>
+  <footer class="wrap footer-inner"><span>© <span data-current-year>2026</span> 전수민 / Portfolio</span><span>STRATEGY PLANNING &amp; BUSINESS OPERATIONS</span></footer>
   <dialog class="email-dialog" id="email-dialog" aria-labelledby="email-dialog-title">
     <div class="email-dialog-header"><h2 id="email-dialog-title">이메일 문의</h2><form method="dialog"><button class="dialog-close" type="submit" aria-label="닫기" title="닫기" autofocus>×</button></form></div>
     <label class="email-label" for="email-address">이메일 주소</label>
@@ -438,7 +501,8 @@
   </dialog>
   <script id="career-data">
 const careerEntries = [
-  { id: 'autostay', start: '2026-01', end: null },
+  { id: 'studio', start: '2026-12', end: null },
+  { id: 'autostay', start: '2026-01', end: '2026-11' },
   { id: 'fastfive', start: '2019-07', end: '2024-01' },
   { id: 'indong', start: '2017-05', end: '2019-02' },
   { id: 'jyp', start: '2016-04', end: '2016-08' }
@@ -474,7 +538,8 @@ function calculateCareer(entries, currentMonth) {
     const end = Math.min(declaredEnd, current);
     // Include both boundary months; overlapping employment counts only once in the total.
     for (let month = start; month <= end; month++) occupied.add(month);
-    return { ...entry, months: Math.max(0, end - start + 1), current: entry.end === null && start <= current };
+    const status = current < start ? 'upcoming' : current <= declaredEnd ? 'current' : 'past';
+    return { ...entry, months: Math.max(0, end - start + 1), status };
   });
   return { total: occupied.size, count: companies.filter(entry => entry.months > 0).length, companies };
 }
@@ -490,15 +555,27 @@ function renderCareerDates(now = new Date()) {
   setText('[data-career-month]', month.replace('-', '.'));
   setText('[data-current-year]', month.slice(0, 4));
   result.companies.forEach(entry => {
-    setText('[data-career-duration="' + entry.id + '"]', formatCareerMonths(entry.months));
-    setText('[data-career-period="' + entry.id + '"]', entry.start.replace('-', '.') + ' - ' +
-      (entry.end === null ? '현재' : entry.end.replace('-', '.')));
-    document.querySelectorAll('[data-career-status="' + entry.id + '"]').forEach(el => {
-      el.textContent = entry.current ? '재직 중' : '재직 종료';
-      el.classList.toggle('live', entry.current);
-      el.closest('.career-row')?.classList.toggle('current', entry.current);
+    const upcoming = entry.status === 'upcoming';
+    const current = entry.status === 'current';
+    const start = entry.start.replace('-', '.');
+    const end = entry.end?.replace('-', '.');
+    document.querySelectorAll('[data-career-duration="' + entry.id + '"]').forEach(el => {
+      el.hidden = upcoming;
+      el.textContent = upcoming ? '' : formatCareerMonths(entry.months);
     });
+    setText('[data-career-period="' + entry.id + '"]', upcoming ? start : start + ' - ' + (current ? '현재' : end));
+    document.querySelectorAll('[data-career-status="' + entry.id + '"]').forEach(el => {
+      el.textContent = upcoming ? '합류 예정' : current ? (end ? '재직 중 (' + end + '까지)' : '재직 중') : '재직 종료';
+      el.classList.toggle('live', current);
+      el.closest('.career-row')?.classList.toggle('current', current);
+    });
+    if (entry.id === 'studio') {
+      const [year, monthNumber] = entry.start.split('-');
+      setText('[data-studio-label]', upcoming ? year + '년 ' + Number(monthNumber) + '월 합류 예정:' : current ? '현재 직책:' : '이전 직책:');
+      setText('[data-studio-remit]', upcoming ? '맡을 예정입니다.' : current ? '맡고 있습니다.' : '맡았습니다.');
+    }
   });
+  document.querySelector('[data-career-snapshot]').hidden = true;
   renderedCareerMonth = month;
 }
 renderCareerDates();
