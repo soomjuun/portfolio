@@ -317,6 +317,8 @@
 
       .role-path li { grid-template-columns: 1fr; gap: 0; margin-top: 8px; }
     }
+    /* Keep related phrases together, allowing long text to reflow at high zoom. */
+    .phrase { display: inline-block; max-width: 100%; vertical-align: top; }
   </style>
 </head>
 <body>
@@ -427,7 +429,7 @@
       <div>
         <p class="eyebrow" id="strategy-projects-title">공개 재무 분석 도구</p>
         <h2 id="finread-title">Finread | 기업 재무 분석 도구</h2>
-        <p class="finread-description">기업의 수익성과 현금 창출력을 함께 살펴봅니다. DART 공시를 바탕으로 영업이익과 영업현금흐름의 변화를 비교하고, 주요 금액을 공시 원문과 대조할 수 있습니다.</p>
+        <p class="finread-description">기업의 수익성과 현금 창출력을 함께 살펴봅니다. DART 공시를 바탕으로 영업이익과 영업현금흐름의 변화를 비교하고, <span class="phrase">주요 금액을</span> <span class="phrase">공시 원문과 대조할 수 있습니다.</span></p>
         <a class="text-link" href="https://googgoog-finread.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Finread 체험하기, 새 창">Finread 체험하기 <span aria-hidden="true">↗</span></a>
       </div>
       <figure class="finance-example">
@@ -439,14 +441,14 @@
             <tr><th scope="row">영업현금흐름</th><td>120억 원</td><td>105억 원</td><td>−12.5%</td></tr>
           </tbody>
         </table>
-        <figcaption>영업이익은 늘었지만 영업현금흐름은 줄었습니다. 매출채권과 재고자산 등 운전자본의 변화를 추가로 살펴볼 필요가 있습니다.</figcaption>
+        <figcaption>영업이익은 늘었지만 영업현금흐름은 줄었습니다. 매출채권과 재고자산 등 <span class="phrase">운전자본의 변화를</span> 추가로 살펴볼 필요가 있습니다.</figcaption>
       </figure>
     </section>
 
     <section class="section wrap" id="experience" aria-labelledby="experience-title">
       <div class="section-heading"><h2 id="experience-title">경력·학력</h2><div class="career-intro">
-        <p>콘텐츠 제작과 패션 영업을 거쳐 공유오피스와 모빌리티 사업의 매출과 수익성, 고객 유지율을 관리했습니다.</p>
-        <p>현재는 광고 및 영화 제작사에서 성장 전략과 투자 방향을 정하고 새로운 사업 기회를 발굴합니다.</p>
+        <p><span class="phrase">콘텐츠 제작과 패션 영업을 거쳐</span> <span class="phrase">공유오피스와 모빌리티 사업의</span> <span class="phrase">매출과 수익성, 고객 유지율을 관리했습니다.</span></p>
+        <p><span class="phrase">현재는 광고 및 영화 제작사에서</span> <span class="phrase">성장 전략과 투자 방향을 정하고</span> <span class="phrase">새로운 사업 기회를 발굴합니다.</span></p>
       </div></div>
       <p class="career-basis">총 경력 <span data-career-total>7년 10개월</span> · <span data-company-count>5</span>개 회사<span class="career-date"><span aria-hidden="true"> · </span><span data-career-month>2026.12</span> 기준 · 입사월과 퇴사월 포함</span></p>
       <p class="detail-period" data-career-snapshot>재직 정보는 2026년 12월 기준입니다.</p>
