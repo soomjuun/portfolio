@@ -109,9 +109,6 @@
     .keep-phrase { display: inline-block; }
     .sentence + .sentence { margin-top: 4px; }
     .hero-description, .career-summary, .career-intro, .contact-copy, .bullets li { text-wrap: pretty; }
-    .role-path { list-style: none; padding: 0; margin: 12px 0 0; color: var(--muted); font-size: 14px; }
-    .role-path li { display: grid; grid-template-columns: 142px 1fr; column-gap: 16px; }
-    .role-path .role-period { font-variant-numeric: tabular-nums; }
     .career-details { margin-top: 3px; }
     .career-extra { padding-top: 12px; }
     .career-extra[open] > summary { margin-bottom: 9px; }
@@ -223,8 +220,6 @@
       .career-role { font-size: 16px; }
       .career-summary { font-size: 14px; }
       .studio-scope { font-size: 14px; gap: 8px 12px; }
-      .role-path { font-size: 13px; }
-      .role-path li { grid-template-columns: 130px 1fr; gap: 8px; }
       .detail-topic h4 { font-size: 15px; }
       .skills-grid, .education { grid-template-columns: minmax(0, 1fr); gap: 16px; }
       .skill-group + .skill-group { border-left: 0; border-top: 1px solid var(--line); padding: 12px 0 0; }
@@ -306,7 +301,6 @@
       .studio-scope { row-gap: 3px; }
       .finance-example table { font-size: 14px; }
       .hero-title { font-size: clamp(18px, 5.25vw, 26px); }
-      .role-path li { gap: 6px; }
     }
     @media (max-width: 359px) {
       .wrap { width: calc(100% - 32px); }
@@ -315,7 +309,6 @@
       .finance-example table { font-size: 13px; }
       .case-tools { padding-inline: 10px; }
 
-      .role-path li { grid-template-columns: 1fr; gap: 0; margin-top: 8px; }
     }
     /* Keep related phrases together, allowing long text to reflow at high zoom. */
     .phrase { display: inline-block; max-width: 100%; vertical-align: top; }
@@ -497,8 +490,7 @@
         <div class="career-company"><h3>패스트파이브</h3><p data-career-period="fastfive">2019.07 - 2024.01</p><p data-career-duration="fastfive">4년 7개월</p></div>
         <div class="career-body"><p class="career-role">사업운영 팀장</p>
           <details class="career-details"><summary>패스트파이브 상세 경력</summary><div class="detail-content">
-            <p class="career-summary"><span class="sentence">사업운영 팀장으로 재계약을 관리하고 담당 팀의 고객 이탈률을 낮췄습니다.</span> <span class="sentence">영업전략 파트장으로 연간 매출을 전망하고 분기 계획과 주간 성과 점검을 맡았습니다.</span></p>
-          <ol class="role-path" aria-label="패스트파이브 역할 변화"><li><span class="role-period">2023.01 - 2024.01</span><span>사업운영 팀장</span></li><li><span class="role-period">2022.01 - 2022.12</span><span>영업전략 파트장</span></li><li><span class="role-period">2019.07 - 2021.12</span><span>커뮤니티 매니저</span></li></ol>
+            <p class="career-summary"><span class="sentence">재계약을 관리해 담당 팀의 고객 이탈률을 낮췄습니다.</span> <span class="sentence">연간 매출을 전망하고 분기별 영업 계획 수립과 주간 성과 점검을 맡았습니다.</span></p>
             <div class="detail-topic"><h4>사업운영 팀장</h4><p class="detail-period">2023.01 - 2024.01</p><ul class="bullets">
               <li>CRM과 서비스 이용 데이터를 바탕으로 리텐션 전략을 기획하고 실행해 담당 팀 고객 이탈률 20% 감소, MRR 10% 증가</li>
               <li>Salesforce와 Pipedrive 기반 재계약 파이프라인 및 고객 정보 관리로 전사 재계약률 90% 달성에 기여</li>
